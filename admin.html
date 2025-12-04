@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        label {
+            display: inline-block;
+            width: 100px;
+        }
+        input, select {
+            margin-bottom: 10px;
+        }
+        #home {
+            background-color:aliceblue;
+            border: 2px solid rgb(34, 34, 35);  
+            color: rgb(85, 4, 146);
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 5px;
+            padding: 4px 14px; /* reduce height */
+            margin-left: 15%;
+        }   
+        #home:hover {
+            background-color: rgb(246, 120, 3);
+            color: thistle;
+            cursor: pointer;
+        }
+        div.nav {   
+            height: 50px;
+            background-color: rgb(76, 158, 76);       
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        h1 {
+           color:blanchedalmond;
+              margin-left: 20px;
+              text-align: center;
+        }
+        </style>
+</head>
+<body>
+    <div class="nav"><h1>Admin Page</h1>
+    <button id="home" onclick="homePage()"> Go to Home Page</button><br>
+  </div>  <br>
+<form id="bookForm">
+    <label for="bookTitle">Book Title:</label>
+    <input type="text" id="bookTitle" name="bookTitle"><br><br>
+
+    <label for="bookAuthor">Book Author:</label>    
+    <input type="text" id="bookAuthor" name="bookAuthor"><br><br>
+
+    <label for="category">Select Category:</label>
+    <select id="category" name="category">
+        <option value="fiction">Fiction</option>
+        <option value="Technical">Technical</option>
+        <option value="Comedy">comedy</option>
+        <option value="history">History</option>
+    </select><br><br>
+</form>
+    <button id="addBook" onclick="addBook()"> Add Book</button> 
+
+    <button id="sorting" onclick="sortBooks()"> Sort Books by Title</button>
+
+     <label for="filter">Apply filter:</label>
+    <select id="filter" onchange="applyFilter()" name="filter">
+         <option value="All">All</option>
+        <option value="fiction">Fiction</option>
+        <option value="Technical">Technical</option>
+        <option value="Comedy">comedy</option>
+    </select><br><br>
+    </form>
+</body>
+<script>
+    window.homePage = function() {
+        window.location.href = './index.html';
+    }
+
+</script>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DomBook App</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color:honeydew
+        }
+          h2 {
+            text-align: center;
+            padding: 12px;
+             margin: 7%;
+             border: 2px dotted rgb(238, 141, 5); 
+             width: 499px;
+             margin-left: 35%;
+             border-radius: 50%;
+                background-color: rgb(173, 220, 70);
+                color: rgb(147, 45, 243);
+        }   
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            color: darkred;
+            cursor: pointer;
+            background-color:darkturquoise;
+            border: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color:gold;
+        }
+        h1 {
+            text-align: center;
+            color: rgb(230, 7, 18);
+            font-style: italic;
+            text-shadow: 1px 2px  #1c1a1a;
+        }
+    </style>
+</head>
+<body>
+   <div><h1>Welcome to book Management App</h1></div>
+    <h2> Welcome to HomePage</h2>
+    <button id="Admin" onclick="adminPage()"> go to Admin Page</button>
+</body>
+<script>
+    window.adminPage = function() {
+        window.location.href = './admin.html';
+    }
+</script>
+</html>
